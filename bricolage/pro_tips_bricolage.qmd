@@ -1,0 +1,137 @@
+---
+title: "DIY and household skills"
+resources:
+  - faucet_installation.pdf
+---
+
+Odd jobs and small household skills gathered from various sources.
+In French this cluster of work is *bricolage*; in British English the
+usual name is **DIY**, with **odd jobs** for the quick repairs and
+ties that sit around a home rather than a full renovation.
+
+## Knots {#sec-diy-knots}
+
+Facebook Reels cannot be embedded with Quarto's
+[video shortcode](https://quarto.org/docs/authoring/videos.html#video-url)
+(YouTube, Vimeo, Brightcove, or a local file). The two knots below
+cover the same jobs as that reel: closing a sack or bag, and hitching
+a line to a fence post.
+
+The **miller's knot** (also called a sack or bag knot) cinches around
+the gathered neck of a bag. Pull the standing part to tighten; it
+holds compost, grain, or refuse sacks without tape.
+
+::: {#fig-knot-bag}
+
+{{< video https://www.youtube.com/watch?v=dTY1jGlV8rw
+    title="Miller's knot (sack or bag knot)"
+    aria-label="Video showing how to tie a miller's knot to close a bag or sack"
+>}}
+
+Miller's knot for closing a bag or sack.
+
+:::
+
+The **clove hitch** is the quick fence knot: two turns around a post
+or rail, with the working end tucked under itself. Use it to hang a
+line, a tool, or a temporary panel. It can slip on a smooth pole, so
+finish with a half hitch if the load matters.
+
+::: {#fig-knot-fence}
+
+{{< video https://www.youtube.com/watch?v=pwdZTHu5rTI
+    title="Clove hitch (rope-end method)"
+    aria-label="Video showing how to tie a clove hitch around a pole with the rope end"
+>}}
+
+Clove hitch for attaching a line to a post or fence.
+
+:::
+
+See @fig-knot-bag for sacks and @fig-knot-fence for posts. Step-by-step
+drawings live on [Animated Knots — miller's knot](https://www.animatedknots.com/millers-knot)
+and [clove hitch](https://www.animatedknots.com/clove-hitch-knot-end).
+
+| Knot | Use at home |
+| --- | --- |
+| Miller's / sack knot | Close compost, grain, or refuse bags |
+| Clove hitch | Temporary hitch on a fence post or rail |
+| Reef (square) knot | Join two ends of similar cord; not for load-bearing |
+
+: Household knots and typical uses. {#tbl-diy-knots}
+
+## Backstitch {#sec-diy-backstitch}
+
+The original note pointed at *point arrière*: that is a **backstitch**
+in hand sewing or embroidery, not a knitting stitch. Each new stitch
+steps back into the end of the previous one, so the line on the front
+looks continuous and holds a seam or a mend.
+
+A clear French walkthrough is
+[Patience et petits points — point arrière](https://patience-et-petits-points.fr/point-arriere/).
+Work on scrap fabric first; keep stitches even and the thread taut,
+not tight enough to pucker.
+
+## Tap installation {#sec-diy-tap}
+
+British usage is **tap**, not faucet. @fig-hansgrohe-tap is the
+Hansgrohe PuraVida basin-mixer install sheet (model 15270XX1), kept
+locally as `faucet_installation.pdf`. Isolate the supplies before you
+start; follow local plumbing rules for stored hot-water temperature.
+
+::: {#fig-hansgrohe-tap}
+
+{{< pdf faucet_installation.pdf width=100% height=800 button="Download Hansgrohe tap installation guide" >}}
+
+Hansgrohe PuraVida basin-mixer installation guide.
+
+:::
+
+The same document is also on
+[Hansgrohe's CDN](https://assets.hansgrohe.com/mam/celum/celum_assets/16__hruh0224_pdf.pdf).
+On HTML, @fig-hansgrohe-tap embeds the PDF with
+[`embedpdf`](https://github.com/jmgirard/embedpdf); the printed book
+gets a download link instead.
+
+Workshop notes from that sheet:
+
+1. Confirm the basin hole is about **35 mm** (1⅜ in) and the deck is
+   no thicker than about **32 mm** (1¼ in).
+2. Drop the mixer in; fit the fibre washer, metal washer, and mounting
+   nut from below, then snug the nut by hand.
+3. Connect the hot and cold flexi tails. **Do not twist the hoses.**
+4. Fit the pop-up waste: white sealing gasket on the flange, then the
+   black mack gasket, friction ring, and retainer nut under the bowl.
+   Do not crush the gasket against the sink before the waste is
+   aligned; then tighten.
+5. Fit the horizontal rod through the waste, hand-tighten the pivot
+   nut, and set the rod clamp with a small flat screwdriver.
+6. Restore the water, check every joint, and work the pop-up through
+   its full travel.
+
+```{mermaid}
+%%| label: fig-tap-install
+%%| fig-cap: "Basin-mixer fitting order (isolate the water first)."
+flowchart TD
+  A[Isolate hot and cold] --> B[Set mixer in the basin hole]
+  B --> C[Fibre washer, metal washer, mounting nut]
+  C --> D[Connect flexi tails — no twist]
+  D --> E[Fit pop-up waste and gaskets]
+  E --> F[Horizontal rod and pivot nut]
+  F --> G[Restore water and leak-check]
+```
+
+## Addressing a letter {#sec-diy-letter}
+
+@fig-letter-layout is a **La Poste** layout (French envelopes):
+recipient block on the right, stamp top-right, sender on the flap.
+Minimum recipient block **10 cm** wide and at most **7 cm** high,
+inset from the edges as marked.
+
+![French envelope layout for recipient, stamp, and sender](../images/how-to-write-letter.png){#fig-letter-layout width=85%}
+
+Royal Mail is different. Put the recipient in the lower half, left
+aligned; the **postcode** on its own last line; the stamp still
+top-right; a return address on the back flap. Do not write in the
+lower-right index band if you are posting in France (@fig-letter-layout,
+zone 5).

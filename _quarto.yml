@@ -7,11 +7,14 @@
 project:
   type: book
   output-dir: _book
+  resources:
+    - bricolage/faucet_installation.pdf
   render:
     - index.qmd
     - gardening/checklists.qmd
     - gardening/plant-care.qmd
     - interior/equipment-lists.qmd
+    - bricolage/pro_tips_bricolage.qmd
     - biking/bike-overview.qmd
     - biking/brakes.qmd
     - biking/gears.qmd
@@ -26,8 +29,8 @@ book:
   title: "How to read this book?"
   description: >
     Practical checklists and maintenance notes for setting up a home,
-    gardening on a balcony or small plot, and keeping a road bike in
-    good working order.
+    gardening on a balcony or small plot, household DIY, and keeping a
+    road bike in good working order.
   author: "Bastien Chassagnol"
   output-file: how-to-read-this-book
   chapters:
@@ -39,6 +42,7 @@ book:
     - part: "Interior DIY and equipment"
       chapters:
         - interior/equipment-lists.qmd
+        - bricolage/pro_tips_bricolage.qmd
     - part: "Bicycle maintenance"
       chapters:
         - biking/bike-overview.qmd

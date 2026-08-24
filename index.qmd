@@ -3,15 +3,15 @@ title: "How to read this book?"
 ---
 
 Practical checklists and maintenance notes for setting up a home,
-gardening on a balcony or small plot, and keeping a road bike in good
-working order.
+gardening on a balcony or small plot, household DIY, and keeping a
+road bike in good working order.
 
 The book is organised in three parts:
 
 1. **Gardening and planting** — containers, substrate, crops, herb
    care on an east-facing balcony, and basic tools.
-2. **Interior DIY and equipment** — room-by-room shopping and setup
-   lists for moving in.
+2. **Interior DIY and equipment** — room-by-room shopping lists,
+   knots, sewing, tap fitting, and how to address a letter.
 3. **Bicycle maintenance** — anatomy, brakes, gears, wheels and tyres,
    and steering adjustment.
 
@@ -23,7 +23,9 @@ can tick items off as you go.
 %%| fig-cap: "High-level structure of this book."
 flowchart LR
   A[Home setup] --> B[Gardening]
-  A --> C[Interior lists]
+  A --> C[Interior DIY]
+  C --> C1[Equipment lists]
+  C --> C2[Household skills]
   A --> D[Bicycle maintenance]
   D --> D1[Overview]
   D --> D2[Brakes]
