@@ -8,19 +8,26 @@ onwards, hot dry summers, mild winters, and occasional Mistral.
 
 The morning sun is enough for Mediterranean herbs without the
 scorching west-facing afternoon that burns basil and parsley in July
-and August. Keep thyme in a **separate, drier pot**; grow basil, curly
-parsley, chives, and dill in richer, moister compost.
+and August. Group pots by how wet the compost should stay. Details
+and the plants already on this balcony (parsley, cherry tomatoes,
+thyme, chives, basil) are in @sec-herb-companions.
 
 ```{mermaid}
 %%| label: fig-herb-pots
 %%| fig-cap: "Suggested pot grouping for an east-facing Marseille balcony."
 flowchart TD
-  A[East balcony — morning sun] --> B[Moist pot]
-  A --> C[Dry pot — thyme alone]
-  A --> D[Tall pot — dill]
+  A[East balcony — morning sun] --> B[Moist herb pot]
+  A --> C[Tomato planter ≥ 30 L]
+  A --> D[Dry pot]
+  A --> E[Mint — own pot]
+  A --> F[Tall pot — dill]
   B --> B1[Basil]
   B --> B2[Curly parsley]
   B --> B3[Chives]
+  C --> C1[Cherry tomatoes]
+  C --> C2[Basil at the foot]
+  D --> D1[Thyme]
+  D --> D2[Sage]
 ```
 
 ## Site and watering {#sec-herb-site}
@@ -33,8 +40,9 @@ flowchart TD
   light screen.
 - **Drainage:** every pot needs holes and a saucer; empty standing
   water after watering so roots do not sit in a puddle.
-- **Summer rhythm:** basil and parsley almost daily in a heatwave;
-  chives every two days; thyme twice a week at most.
+- **Summer rhythm:** basil, parsley, mint, and cherry tomatoes almost
+  daily in a heatwave; chives every two days; thyme and sage twice a
+  week at most.
 
 ## Basil {#sec-basil}
 
@@ -47,8 +55,9 @@ flowchart TD
 - **Humidity:** mist leaves in very dry Mistral weather; good air
   around the plant still matters (do not crowd).
 - **Support:** none. See **Trimming** below.
-- **Companions:** curly parsley and chives in the same wide pot.
-  Keep thyme out of this mix.
+- **Companions:** curly parsley and chives in the same wide pot, or
+  a plant at the foot of the cherry tomatoes. Keep thyme and sage
+  out of this mix.
 
 ### Trimming basil for harvest {#sec-basil-trim}
 
@@ -137,8 +146,8 @@ flowchart TD
 - **Substrate:** grittier mix (potting compost plus sand or fine
   gravel). No rich nitrogen feed.
 - **Support:** none. See **Trimming** below.
-- **Companions:** grow **alone**. It wants drier roots than basil,
-  parsley, and dill.
+- **Companions:** sage, in a gritty pot. It wants drier roots than
+  basil, parsley, tomatoes, and dill. See @sec-herb-companions.
 
 ### Trimming thyme for harvest {#sec-thyme-trim}
 
@@ -182,6 +191,46 @@ it into a perennial bush like basil.
 5. When a stem is for the vase or the kitchen, cut it near the base;
    the remaining seedlings in the pot will take over.
 
+## Sage {#sec-sage}
+
+*(sauge)*
+
+Common sage (*Salvia officinalis*) is a drought-tolerant evergreen
+shrub. These notes follow the
+[RHS guide to growing sage](https://www.rhs.org.uk/herbs/sage/grow-your-own).
+On this balcony it belongs with thyme, not with the moist herbs.
+
+- **Light:** the brightest edge of the balcony, sheltered from a hard
+  Mistral. Afternoon shade is acceptable; a waterlogged saucer is not.
+- **Water:** as for thyme. Water through the first summer after
+  planting, then only when the compost has dried. In winter, tip out
+  the saucer and, if the pot is small, move it against the wall so
+  winter rain does not sit on the crown.
+- **Substrate:** peat-free soil-based compost with up to a quarter
+  horticultural grit. A pot at least **30 cm** wide and deep, with
+  drainage holes. Do not feed plants in the ground; a pot that has
+  held the same plant for more than a year can take a light general
+  granular feed in late spring.
+- **Support:** none. Plants reach about 30–90 cm depending on the
+  variety. Purple-leaved ‘Purpurascens’ and large-leaved ‘Berggarten’
+  both hold an RHS Award of Garden Merit.
+- **Companions:** thyme. Keep it out of the basil, parsley, and tomato
+  pots.
+
+### Trimming sage for harvest {#sec-sage-trim}
+
+Sage becomes woody after several years, and old bare wood often
+refuses to reshoot.
+
+1. Pick young leaves or short green shoots through the year. Spring
+   and summer growth has the best flavour.
+2. In mid- to late spring, lightly trim the green growth so the shrub
+   stays dense. Do not cut hard into bare wood.
+3. After flowering, remove spent flower stems in late summer.
+4. Replace a straggly plant after about six or seven years. Softwood
+   cuttings in late spring root readily, and a low stem can be pegged
+   into a neighbouring pot to layer.
+
 ## Curly parsley {#sec-parsley}
 
 *(persil frisé)*
@@ -208,15 +257,94 @@ Parsley grows from a central crown. If you cut that, the plant stops.
    seed. Start a replacement pot: parsley in a container is not
    worth keeping once it has bolted in summer heat.
 
+## Mint {#sec-mint}
+
+*(menthe)*
+
+Mint wants the opposite of sage: compost that stays fresh, and a pot
+of its own. These notes follow
+[Jardiland — mint planting, care, and harvest](https://www.jardiland.com/conseils-idees/menthe-plantation-entretien-recolte#culture-et-entretien-de-la-menthe).
+Spearmint (*Mentha spicata*, including Moroccan mint) and peppermint
+(*Mentha* × *piperita*) are the usual culinary choices. Peppermint
+sets no seed; increase it by division or by rooting a stem in water.
+
+- **Light:** morning sun and afternoon shade suit it. Flowering is
+  heavier in more sun, but the compost must stay moist either way.
+- **Water:** keep the compost fresh through dry spells. A baked pot
+  is the usual reason mint fails on a balcony. Empty the saucer so
+  the crown is not standing in water overnight.
+- **Substrate:** any potting compost that stays open and does not
+  pan. Use a pot you can tip out: the crown fills it within a year.
+- **Support:** none. Most kinds reach 30–50 cm, taller in flower.
+- **Companions:** none in the same compost. Runners swamp basil,
+  parsley, and tomatoes. Keep the pot beside the chives (see
+  @sec-herb-companions).
+
+### Trimming mint for harvest {#sec-mint-trim}
+
+1. Cut stems cleanly with scissors. Do not pull them.
+2. Take about **three-quarters of the stem**, leaving the lowest two
+   pairs of leaves so the crown can reshoot.
+3. Pick as you need leaves. For winter, dry sprigs. Do not freeze
+   loose leaves — they blacken as they thaw. Leaves frozen in ice
+   cubes are fine for drinks.
+4. Each spring, split the crown and replant a portion in fresh
+   compost. Cut back any runners that escape the drainage holes.
+
+## Which plants share a pot {#sec-herb-companions}
+
+The limit on this balcony is water, not folklore. Plants that like
+the same compost can share a pot. Plants that do not should sit side
+by side, not in the same root run.
+
+| Pot | Plants already here | Why |
+| --- | --- | --- |
+| Moist herb pot | Basil, curly parsley, chives | All want compost that does not dry out |
+| Tomato planter, ≥ 30 L | Cherry tomatoes, with basil at the foot | Same moisture and feed; basil stays low while the tomatoes are staked |
+| Dry, gritty pot | Thyme and sage | Both rot if they share the tomato or basil compost |
+| Mint, alone | Mint | Runners take a shared pot within a season |
+| Dill, alone | Dill | Tall, brittle, and happier not shading the basil |
+
+: Pot groups for the herbs and cherry tomatoes on this balcony. {#tbl-herb-companions}
+
+Parsley and chives can also go at the foot of the tomatoes if the
+planter is wide enough. If you do that, do not also cram them into
+the small herb pot — one home each.
+
+Two pairings are worth keeping even when the pots stay separate:
+
+- **Chives next to mint.** Jardiland notes that chives grown nearby
+  help keep rust off mint. Nearby means the next pot, not the same
+  compost.
+- **Sage next to thyme**, not next to basil. Sage, like thyme, is a
+  Mediterranean shrub in free-draining compost
+  ([RHS](https://www.rhs.org.uk/herbs/sage/grow-your-own)). Basil and
+  the cherry tomatoes want the opposite.
+
+```{mermaid}
+%%| label: fig-herb-companions
+%%| fig-cap: "What may share compost, and what must stay in its own pot."
+flowchart TD
+  A[Same compost?] --> B[Basil + parsley + chives]
+  A --> C[Cherry tomatoes + basil]
+  A --> D[Thyme + sage]
+  A --> E[Mint alone]
+  A --> F[Dill alone]
+  E --> G[Sit the mint pot beside the chives]
+```
+
 ## Quick reference {#sec-herb-table}
 
 | Herb | Moisture | Harvest cut | Same pot as |
 | --- | --- | --- | --- |
-| Basil | High | Above a leaf-pair node | Parsley, chives |
+| Basil | High | Above a leaf-pair node | Parsley, chives, or at the foot of tomatoes |
 | Chives | Medium | Shear 2–3 cm above soil | Basil, parsley |
-| Thyme | Low | Green tips only; never old wood | Alone |
+| Thyme | Low | Green tips only; never old wood | Sage |
+| Sage | Low | Green tips; light spring trim | Thyme |
 | Dill | Medium–high | Side stems; before the umbel | Alone |
 | Curly parsley | High | Outer stems at the crown | Basil, chives |
+| Mint | High | Three-quarters of the stem | Alone; pot beside the chives |
+| Cherry tomatoes | High | Pick ripe fruit; stake climbers | Basil at the foot |
 
 : Herb care on an east-facing Marseille balcony. {#tbl-herb-care}
 
@@ -225,10 +353,10 @@ Parsley grows from a central crown. If you cut that, the plant stops.
 %%| fig-cap: "Weekly care loop in a Marseille summer."
 flowchart LR
   A[Morning sun on balcony] --> B{Compost dry?}
-  B -->|Basil / parsley / dill| C[Water that evening]
+  B -->|Basil, parsley, mint, tomatoes, dill| C[Water that evening]
   B -->|Chives| D[Water if top cm is dry]
-  B -->|Thyme| E[Wait — water twice a week]
-  C --> F[Trim basil at a node; shear chives; outer parsley stems]
+  B -->|Thyme and sage| E[Wait — twice a week at most]
+  C --> F[Trim moist herbs; leave mint and tomatoes in their own pots]
   D --> F
-  E --> G[Do not feed thyme]
+  E --> G[Do not feed thyme or sage]
 ```

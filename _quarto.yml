@@ -56,7 +56,6 @@ book:
   repo-branch: main
   repo-actions: [edit, issue, source]
   open-graph: true
-  downloads: [pdf]
   comments:
     hypothesis: true
   page-footer:
@@ -99,11 +98,6 @@ format:
       theme: default
     comments:
       hypothesis: true
-  typst:
-    papersize: a4
-    margin:
-      x: 2cm
-      y: 2.5cm
 
 # =========================
 # Filters and execution

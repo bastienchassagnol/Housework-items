@@ -89,9 +89,9 @@ Hansgrohe PuraVida basin-mixer installation guide.
 
 The same document is also on
 [Hansgrohe's CDN](https://assets.hansgrohe.com/mam/celum/celum_assets/16__hruh0224_pdf.pdf).
-On HTML, @fig-hansgrohe-tap embeds the PDF with
-[`embedpdf`](https://github.com/jmgirard/embedpdf); the printed book
-gets a download link instead.
+@fig-hansgrohe-tap embeds the PDF with
+[`embedpdf`](https://github.com/jmgirard/embedpdf). Without JavaScript
+the page offers a download link instead.
 
 Workshop notes from that sheet:
 
